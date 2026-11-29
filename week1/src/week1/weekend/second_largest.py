@@ -1,1 +1,0 @@
- #second_largest(numbers), handling duplicates and short lists [4, 9, 9, 2] → 4
