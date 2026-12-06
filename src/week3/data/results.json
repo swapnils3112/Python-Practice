@@ -1,0 +1,86 @@
+{
+  "UDI": {
+    "Count": 5,
+    "Min": 1.0,
+    "Max": 5.0,
+    "Mean": 3.0,
+    "Missing Values": 0
+  },
+  "Air temperature [K]": {
+    "Count": 5,
+    "Min": 298.1,
+    "Max": 298.2,
+    "Mean": 298.15999999999997,
+    "Missing Values": 0
+  },
+  "Process temperature [K]": {
+    "Count": 5,
+    "Min": 308.5,
+    "Max": 308.7,
+    "Mean": 308.62,
+    "Missing Values": 0
+  },
+  "Rotational speed [rpm]": {
+    "Count": 5,
+    "Min": 1408.0,
+    "Max": 1551.0,
+    "Mean": 1459.6,
+    "Missing Values": 0
+  },
+  "Torque [Nm]": {
+    "Count": 5,
+    "Min": 39.5,
+    "Max": 49.4,
+    "Mean": 43.6,
+    "Missing Values": 0
+  },
+  "Tool wear [min]": {
+    "Count": 5,
+    "Min": 0.0,
+    "Max": 9.0,
+    "Mean": 4.8,
+    "Missing Values": 0
+  },
+  "Machine failure": {
+    "Count": 5,
+    "Min": 0.0,
+    "Max": 0.0,
+    "Mean": 0.0,
+    "Missing Values": 0
+  },
+  "TWF": {
+    "Count": 5,
+    "Min": 0.0,
+    "Max": 0.0,
+    "Mean": 0.0,
+    "Missing Values": 0
+  },
+  "HDF": {
+    "Count": 5,
+    "Min": 0.0,
+    "Max": 0.0,
+    "Mean": 0.0,
+    "Missing Values": 0
+  },
+  "PWF": {
+    "Count": 5,
+    "Min": 0.0,
+    "Max": 0.0,
+    "Mean": 0.0,
+    "Missing Values": 0
+  },
+  "OSF": {
+    "Count": 5,
+    "Min": 0.0,
+    "Max": 0.0,
+    "Mean": 0.0,
+    "Missing Values": 0
+  },
+  "RNF": {
+    "Count": 5,
+    "Min": 0.0,
+    "Max": 0.0,
+    "Mean": 0.0,
+    "Missing Values": 0
+  }
+}

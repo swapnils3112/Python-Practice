@@ -1,0 +1,8 @@
+2026-11-12 10:00:01 INFO System start
+2026-11-12 10:00:05 INFO Pump on
+2026-11-12 10:02:13 WARN Pressure high valve_3 215
+2026-11-12 10:02:40 
+2026-11-12 10:05:00 INFO Pressure normal valve_3 180
+2026-11-12 10:07:22 ERROR Sensor s2 timeout
+2026-11-12 10:09:10 WARN Oil temp high 92
+2026-11-12 10:10:00 INFO System stop

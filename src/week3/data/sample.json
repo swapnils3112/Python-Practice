@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-11-12",
+    "time": "10:00:01",
+    "level": "INFO",
+    "message": "System start\n"
+  },
+  {
+    "date": "2026-11-12",
+    "time": "10:00:05",
+    "level": "INFO",
+    "message": "Pump on\n"
+  },
+  {
+    "date": "2026-11-12",
+    "time": "10:02:13",
+    "level": "WARN",
+    "message": "Pressure high valve_3 215\n"
+  },
+  {
+    "date": "2026-11-12",
+    "time": "10:02:40",
+    "level": "ERROR",
+    "message": "Valve valve_3 stuck\n"
+  },
+  {
+    "date": "2026-11-12",
+    "time": "10:05:00",
+    "level": "INFO",
+    "message": "Pressure normal valve_3 180\n"
+  },
+  {
+    "date": "2026-11-12",
+    "time": "10:07:22",
+    "level": "ERROR",
+    "message": "Sensor s2 timeout\n"
+  },
+  {
+    "date": "2026-11-12",
+    "time": "10:09:10",
+    "level": "WARN",
+    "message": "Oil temp high 92\n"
+  },
+  {
+    "date": "2026-11-12",
+    "time": "10:10:00",
+    "level": "INFO",
+    "message": "System stop"
+  }
+]

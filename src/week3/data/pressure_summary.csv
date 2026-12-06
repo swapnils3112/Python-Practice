@@ -1,0 +1,4 @@
+sensor,min,max,avg
+sensor_1,12.5,13.0,12.72
+sensor_2,15.2,15.8,15.5
+sensor_3,11.8,15.5,12.74
